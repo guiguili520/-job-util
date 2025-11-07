@@ -72,13 +72,17 @@ function moduleAutoRetry (ddvUtil, context, inject) {
                 } else {
                   Message({
                     type: 'info',
-                    message: e.message || '取消操作'
+                    message: e.message || '取消操作',
+                    duration: 5000,
+                    showClose: true
                   })
                 }
               } else {
                 Message({
                   type: 'info',
-                  message: e.message || '取消操作'
+                  message: e.message || '取消操作',
+                  duration: 5000,
+                  showClose: true
                 })
               }
             })
@@ -89,12 +93,16 @@ function moduleAutoRetry (ddvUtil, context, inject) {
       } else if (e === 'cancel') {
         Message({
           type: 'info',
-          message: '取消操作'
+          message: '取消操作',
+          duration: 5000,
+          showClose: true
         })
       } else if (e.name === 'CancelError') {
         Message({
           type: 'info',
-          message: e.message || '取消输入'
+          message: e.message || '取消输入',
+          duration: 5000,
+          showClose: true
         })
       } else {
         if (e.exceptionId === 'UNKNOW_ERROR' || e.message === 'Unknow Error') {
