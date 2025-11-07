@@ -51,6 +51,12 @@ Vue.prototype.$prompt = MessageBox.prompt
 Vue.prototype.$notify = Notification
 Vue.prototype.$message = Message
 Vue.prototype.$ELEMENT = { size: 'small' }
+
+// 设置全局 Element UI 消息配置，增加默认显示时间
+Vue.prototype.$message.config({
+  duration: 5000,
+  showClose: true
+})
 Vue.prototype.$MessageBox = MessageBox
 
 Vue.prototype.$setTimeoutLast = setTimeoutLast
